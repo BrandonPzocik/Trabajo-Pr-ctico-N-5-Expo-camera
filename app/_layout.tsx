@@ -1,4 +1,3 @@
-// app/_layout.tsx
 import { Stack } from "expo-router";
 
 export default function Layout() {
@@ -8,6 +7,7 @@ export default function Layout() {
       <Stack.Screen name="register" options={{ title: "Registro Facial" }} />
       <Stack.Screen name="login" options={{ title: "Ingreso Facial" }} />
       <Stack.Screen name="panel" options={{ title: "Panel" }} />
+      <Stack.Screen name="panel/productos" options={{ title: "Productos" }} />
     </Stack>
   );
 }

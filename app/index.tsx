@@ -9,10 +9,10 @@ export default function Index() {
   return (
     <View style={styles.container}>
       <View style={styles.header}>
-        <Text style={styles.title}>Ministerio de Turismo</Text>
-        <Text style={styles.subtitle}>Sistema de Verificación</Text>
+        <Text style={styles.title}>MINISTERIO DE TURISMO</Text>
+        <Text style={styles.subtitle}>SISTEMA DE VERIFICACIÓN</Text>
         <Text style={styles.description}>
-          Accede de forma segura con reconocimiento facial
+          Acceso seguro con reconocimiento facial
         </Text>
       </View>
 
@@ -21,19 +21,19 @@ export default function Index() {
           style={[styles.btn, styles.primaryBtn]}
           onPress={() => router.push("/login")}
         >
-          <Text style={styles.primaryBtnText}>Ingresar</Text>
+          <Text style={styles.primaryBtnText}>INGRESAR</Text>
         </TouchableOpacity>
 
         <TouchableOpacity
           style={[styles.btn, styles.secondaryBtn]}
           onPress={() => router.push("/register")}
         >
-          <Text style={styles.secondaryBtnText}>Registrarse</Text>
+          <Text style={styles.secondaryBtnText}>REGISTRARSE</Text>
         </TouchableOpacity>
       </View>
 
       <View style={styles.footer}>
-        <Text style={styles.footerText}>Verificación biométrica segura</Text>
+        <Text style={styles.footerText}>VERIFICACIÓN BIOMÉTRICA SEGURA</Text>
       </View>
     </View>
   );
@@ -42,7 +42,7 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#0f172a",
     paddingHorizontal: 24,
     paddingVertical: 40,
   },
@@ -55,12 +55,12 @@ const styles = StyleSheet.create({
   logoPlaceholder: {
     width: 80,
     height: 80,
-    backgroundColor: "#3b82f6",
-    borderRadius: 40,
+    backgroundColor: "#1e40af",
+    borderRadius: 8, // Made more angular instead of circular
     justifyContent: "center",
     alignItems: "center",
     marginBottom: 24,
-    shadowColor: "#3b82f6",
+    shadowColor: "#1e40af",
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.3,
     shadowRadius: 8,
@@ -70,69 +70,75 @@ const styles = StyleSheet.create({
     fontSize: 32,
   },
   title: {
-    fontSize: 32,
-    fontWeight: "800",
-    color: "#1e293b",
+    fontSize: 28, // Slightly smaller but bolder
+    fontWeight: "900", // Made even bolder
+    color: "#f8fafc",
     marginBottom: 8,
     textAlign: "center",
-    letterSpacing: -0.5,
+    letterSpacing: 2, // Increased letter spacing for more masculine feel
   },
   subtitle: {
-    fontSize: 20,
-    color: "#475569",
+    fontSize: 18,
+    color: "#cbd5e1",
     marginBottom: 12,
-    fontWeight: "600",
+    fontWeight: "700", // Made bolder
     textAlign: "center",
+    letterSpacing: 1, // Added letter spacing
   },
   description: {
     fontSize: 16,
-    color: "#64748b",
+    color: "#94a3b8",
     textAlign: "center",
     lineHeight: 24,
+    fontWeight: "500", // Made slightly bolder
   },
   buttonContainer: {
     paddingHorizontal: 8,
     gap: 16,
   },
   btn: {
-    paddingVertical: 18,
+    paddingVertical: 20, // Made buttons taller
     paddingHorizontal: 24,
-    borderRadius: 16,
+    borderRadius: 8, // Made more angular
     alignItems: "center",
     shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.15,
+    shadowOpacity: 0.25, // Increased shadow for more depth
     shadowRadius: 8,
-    elevation: 6,
+    elevation: 8,
   },
   primaryBtn: {
-    backgroundColor: "#3b82f6",
-    shadowColor: "#3b82f6",
+    backgroundColor: "#1e40af",
+    shadowColor: "#1e40af",
+    borderWidth: 2,
+    borderColor: "#3730a3",
   },
   secondaryBtn: {
-    backgroundColor: "#ffffff",
+    backgroundColor: "#374151",
     borderWidth: 2,
-    borderColor: "#e2e8f0",
+    borderColor: "#6b7280",
     shadowColor: "#000",
   },
   primaryBtnText: {
     color: "#ffffff",
-    fontSize: 18,
-    fontWeight: "700",
-    letterSpacing: 0.5,
+    fontSize: 16, // Slightly smaller but bolder
+    fontWeight: "800", // Made bolder
+    letterSpacing: 1.5, // Increased letter spacing
   },
   secondaryBtnText: {
-    color: "#374151",
-    fontSize: 18,
-    fontWeight: "600",
-    letterSpacing: 0.5,
+    color: "#f3f4f6",
+    fontSize: 16,
+    fontWeight: "700", // Made bolder
+    letterSpacing: 1.5, // Increased letter spacing
   },
   footer: {
     paddingTop: 32,
     alignItems: "center",
   },
   footerText: {
-    fontSize: 14,
+    fontSize: 12, // Made smaller
     color: "#64748b",
     textAlign: "center",
+    fontWeight: "600", // Made bolder
+    letterSpacing: 1, // Added letter spacing
   },
 });
